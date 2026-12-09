@@ -1,6 +1,6 @@
 {
   "name": "省域新媒体技能包",
-  "version": "2026.11.10",
+  "version": "2026.12.09",
   "python_minimum": "3.9",
   "skills": [
     {
@@ -26,7 +26,7 @@
       ],
       "license_files": [],
       "file_count": 3,
-      "sha256": "3a91089897ef1babf159fecdcb88f9f20d7f26b581f49710bd3b6a8267056735",
+      "sha256": "eebb7d7ebfc44f5ade7718bfa272cfc38b574e5b90c48fa2fecb21b38b116e86",
       "external_tools": [
         "dingtalk-cli",
         "ego-browser"
@@ -389,6 +389,28 @@
       ]
     },
     {
+      "id": "obsidian-second-brain",
+      "title": "第二大脑",
+      "category": "06 日报与知识管理",
+      "scope": "team",
+      "path": "skills/obsidian-second-brain",
+      "core": false,
+      "requirements": "Obsidian；老师指定要使用的笔记库",
+      "source": {
+        "kind": "created-in-project",
+        "reference": "Tiago Forte 的 PARA 方法",
+        "reference_url": "https://fortelabs.com/blog/para/",
+        "last_checked": "2026-12-09",
+        "check_result": "maintained-in-project"
+      },
+      "adaptations": [
+        "用备课、教研和家校沟通举例，补充新建笔记库与现有笔记库的整理做法"
+      ],
+      "file_count": 1,
+      "sha256": "86c9edd0bef98aa469be5125d11263a060474549d27ef98c5c70e190cb2684f3",
+      "license_files": []
+    },
+    {
       "id": "obsidian-cli",
       "title": "Obsidian笔记操作",
       "category": "06 日报与知识管理",
@@ -486,7 +508,7 @@
     },
     {
       "id": "douyin-live-competitor-monitor",
-      "title": "竞品直播间监控运维",
+      "title": "检查同行直播监测",
       "category": "03 抖音与调研",
       "scope": "team",
       "path": "skills/douyin-live-competitor-monitor",
