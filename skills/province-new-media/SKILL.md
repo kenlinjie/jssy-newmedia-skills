@@ -13,7 +13,7 @@ description: 省域新媒体工作的技能入口。用于跨公众号、直播�
 - 升学公众号写稿与排版：`gzh-design`，已有原稿直接处理，检索写作保留事实核验与来源披露。
 - 文案润色：`write`。
 - 直播后台数据填表：`live-backend-to-sheet`，用 ego Lite 实查登录账号，按老师提供的表头填写确定数据并读回；不确定的先不写，填后主动用大白话问清处理方向。钉钉目标表用 `dws`。
-- 差旅报销：`egolite-travel-reimbursement`，引导老师本人登录 ego Lite，按当前财务要求、实际页面和本次票据填单；旧单只作参考，不确定就用大白话问，默认存草稿不提交。
+- 差旅报销：`egolite-travel-reimbursement`，引导老师本人登录 ego Lite，先学本人审批通过的旧单（含审批记录和附件），出填法卡确认一次再填，也处理被驳回的单；个人填法存在项目外，默认存草稿不提交。
 - 公开抖音对标：`douyin-benchmark`；视频与画面复盘：`watch`；转写：`local-sota-transcription`；口播剪辑：`remotion-talking-head`。
 - 日报：`daily-report-universal`，按使用者本人的真实素材和历史习惯生成。个人配置与样本保存在项目外，不改写共享模板。
 - PPT 制作与培训汇报：统一使用 `ppt-master`，以用户要求的格式为准。

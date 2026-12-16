@@ -1,6 +1,6 @@
 {
   "name": "省域新媒体技能包",
-  "version": "2026.12.09",
+  "version": "2026.12.16",
   "python_minimum": "3.9",
   "skills": [
     {
@@ -26,7 +26,7 @@
       ],
       "license_files": [],
       "file_count": 3,
-      "sha256": "eebb7d7ebfc44f5ade7718bfa272cfc38b574e5b90c48fa2fecb21b38b116e86",
+      "sha256": "d57159f924c7e14dc59ff5190a022b620db50e18f11e8bbde5b4b512f67b7eaf",
       "external_tools": [
         "dingtalk-cli",
         "ego-browser"
@@ -178,27 +178,28 @@
       "scope": "team",
       "path": "skills/egolite-travel-reimbursement",
       "core": false,
-      "requirements": "ego Lite 与 ego-browser；本人或获授权的报销账号；本次发票、行程和当地要求",
+      "requirements": "ego Lite 与 ego-browser；本人报销账号和审批通过的旧单；本次发票和行程",
       "source": {
         "kind": "bundled-skill",
         "reference": "egolite-travel-reimbursement",
-        "last_checked": "2026-11-10",
+        "last_checked": "2026-12-16",
         "check_result": "local-source-reviewed-adapted"
       },
       "adaptations": [
-        "当前财务要求和实际页面优先，旧单只作参考，不跨地区套填法",
-        "引导老师本人登录；不确定的信息用大白话集中确认；首次上传发票前说明查验与可能锁定并取得同意",
-        "分别核对票据、补助或扣减与支付金额；保存后读回；关键项未核清不提交"
+        "先学老师本人审批通过的旧单（含审批记录和附件清单），系统默认带出的单位和成本中心不作依据",
+        "填法卡、发票清单和上传确认合成一次提问；默认存草稿，保存后读回；补充驳回修改流程",
+        "个人填法改用空白example模板，安装时生成local-config.md；包内只写系统菜单名，不写内网网址"
       ],
       "required_files": [
-        "agents/openai.yaml"
+        "agents/openai.yaml",
+        "local-config.example.md"
       ],
       "license_files": [],
       "external_tools": [
         "ego-browser"
       ],
-      "file_count": 2,
-      "sha256": "ae956a801d44e322f19db9c0a266f9ec3d30e350ca4d99a045994f0c34278653"
+      "file_count": 3,
+      "sha256": "f6af0ca8349c15153ce90a4353987b69296da6af54c1ee34b925e99db9fbe693"
     },
     {
       "id": "write",
