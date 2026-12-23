@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | 公众号写稿与排版 | [gzh-design](../../gzh-design/SKILL.md) | Python 3；检索与头图按当前宿主实际能力使用 |
 | 同行直播监测 | [douyin-live-competitor-monitor](../../douyin-live-competitor-monitor/SKILL.md) | 要盯的账号；做法按老师电脑的条件选，最轻的一种不用装东西 |
-| 业务台账同步 | [ledger-sync-sop](../../ledger-sync-sop/SKILL.md) | 源系统与共享台账的本人编辑权限；ego Lite 复用登录态；写入方式按各环境工具链 |
+| 业务台账同步 | [ledger-sync-sop](../../ledger-sync-sop/SKILL.md) | 能看到数据的那一头和要写的表格；用什么读、怎么写，按老师手头的来 |
 | ego Lite 差旅报销 | [egolite-travel-reimbursement](../../egolite-travel-reimbursement/SKILL.md) | ego Lite；本人报销账号和审批通过的旧单；本次发票和行程 |
 | 文案修改与去AI腔 | [write](../../write/SKILL.md) | 用户原稿或明确的写作事实 |
 | 查找与保存资料 | [查找出处](../../agent-reach/SKILL.md) · [保存网页正文](../../defuddle/SKILL.md) | 按手头线索选择。已有链接时可直接提取正文 |

@@ -68,6 +68,6 @@ python3 scripts/skillpack.py package
 
 公开来源、许可文件、依赖和整合适配见 [catalog.json](catalog.json) 与 [许可说明](THIRD_PARTY.md)。保留各技能必要的公开署名和许可。更新技能后复核正文和资源，再更新哈希并运行检查。
 
-来源核对、更新内容和 2026-12-18 的精简见 [来源更新记录](docs/来源更新记录.md)；未确认公开上游的技能单独标明核对范围。
+每次改了什么、来源核对到哪个版本，见 [来源更新记录](docs/来源更新记录.md)。
 
 项目同步到 [GitHub 仓库](https://github.com/kenlinjie/jssy-newmedia-skills) 与 [Gitee 镜像](https://gitee.com/Ken-Lin-Jie/jssy-newmedia-skills)，只维护通用技能、公开参考和空白模板。后续更新先执行检查，再提交并推送 `main` 分支；推送到 `main` 后由 GitHub Actions 自动同步到 Gitee。

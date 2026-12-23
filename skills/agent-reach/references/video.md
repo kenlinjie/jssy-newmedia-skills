@@ -14,10 +14,10 @@ yt-dlp --dump-json "URL"
 
 ```bash
 # 下载字幕 (不下载视频)
-yt-dlp --write-sub --write-auto-sub --sub-lang "zh-Hans,zh,en" --skip-download -o "/tmp/%(id)s" "URL"
+yt-dlp --write-sub --write-auto-sub --sub-lang "zh-Hans,zh,en" --skip-download -o "%(id)s" "URL"
 
 # 然后读取 .vtt 文件
-cat /tmp/VIDEO_ID.*.vtt
+cat VIDEO_ID.*.vtt
 ```
 
 ### 获取评论
@@ -26,7 +26,7 @@ cat /tmp/VIDEO_ID.*.vtt
 # 提取评论（best-effort，不保证完整）
 yt-dlp --write-comments --skip-download --write-info-json \
   --extractor-args "youtube:max_comments=20" \
-  -o "/tmp/%(id)s" "URL"
+  -o "%(id)s" "URL"
 # 评论在 .info.json 的 comments 字段中
 ```
 
@@ -58,7 +58,7 @@ yt-dlp --dump-json "ytsearch5:query"
 ```bash
 # 视频没有字幕时的兜底：下载音频并用 Whisper 转写（Groq 免费 key 即可）
 agent-reach transcribe "https://www.youtube.com/watch?v=VIDEO_ID"
-agent-reach transcribe ./local_audio.mp3 -o /tmp/transcript.txt
+agent-reach transcribe ./local_audio.mp3 -o transcript.txt
 ```
 
 > `agent-reach transcribe` 只接收公开 http(s) URL 或本地音频文件。用 `ytsearch5:` 搜索时，先从 yt-dlp 结果里选出具体视频 URL，再转写。
@@ -104,8 +104,8 @@ opencli bilibili video BVxxx -f yaml
 
 ```bash
 UA="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
-curl -s -c /tmp/bili_ck.txt -o /dev/null -A "$UA" "https://www.bilibili.com/"
-curl -s -b /tmp/bili_ck.txt -A "$UA" -e "https://www.bilibili.com/" \
+curl -s -c bili_ck.txt -o /dev/null -A "$UA" "https://www.bilibili.com/"
+curl -s -b bili_ck.txt -A "$UA" -e "https://www.bilibili.com/" \
   "https://api.bilibili.com/x/web-interface/search/all/v2?keyword=QUERY&page=1"
 ```
 

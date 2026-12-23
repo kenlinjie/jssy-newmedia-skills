@@ -26,7 +26,7 @@
       ],
       "license_files": [],
       "file_count": 3,
-      "sha256": "38b75c0f2f21e0012f4845b9723bde5d6f3365efdb0dff614da1fea73f9d0794",
+      "sha256": "f18561b9744479217ba5b79bb751fb188208780b3c85bbe8df151c6806162d60",
       "external_tools": [
         "dingtalk-cli",
         "ego-browser"
@@ -52,10 +52,10 @@
       "adaptations": [
         "保留本机完整主题库与写作排版流程；补回已核实上游AGPL许可",
         "合入上游曜金专业风、黑金刊主题及预览；保留写作、头图、主题选择与单HTML交付流程",
-        "写稿放宽到各学段和题材；头图尺寸、结尾引导和版式细节改为默认值；补充单篇仿样和跑不了 Python 时的做法"
+        "写稿放宽到各学段和题材；头图尺寸、结尾引导和版式细节改为默认值；补充单篇仿样和跑不了 Python 时的做法；主题适用场景补上升学类题材"
       ],
       "file_count": 25,
-      "sha256": "1b60fc7ece751d931cf9fd52fdf55bc4acb5cbfb208239f580d4b633c8cfbb42",
+      "sha256": "efebd441e075c4db47b22feb9b0ef43b57e9171985163331eaca6dc50a0807d2",
       "license_files": [
         "LICENSE"
       ]
@@ -97,19 +97,28 @@
       "scope": "team",
       "path": "skills/write",
       "core": true,
-      "requirements": "用户原稿或明确的写作事实",
+      "requirements": "要改的稿子；从头写时说清写给谁、讲什么",
       "source": {
         "kind": "bundled-skill",
         "reference": "write",
-        "last_checked": "2026-10-28",
-        "check_result": "local-source-reviewed-no-new-content"
+        "repository": "https://github.com/tw93/Waza",
+        "upstream_revision": "f223a6361ede15b4ff54fc7d215c89001da12389",
+        "upstream_path": "skills/write",
+        "last_checked": "2026-12-23",
+        "check_result": "adapted"
       },
       "adaptations": [
-        "把非标准顶层when_to_use与dispatch_intent保留到metadata，兼容标准技能frontmatter"
+        "入口改成中文，先写改多少、怎么改得像老师本人，再按稿子类型分开说",
+        "新增老师日常稿子的整段改前改后；中英文参考各放宽几处写死的规定，其余沿用上游"
       ],
-      "file_count": 12,
-      "sha256": "f10ae71d942dca9f89bc4760c7153cf225fe1998aef3d9549896725bdc909f9e",
-      "license_files": []
+      "file_count": 14,
+      "sha256": "5a4bc2fcea82e5626dfb08337980a7c20372a3e2f984d775b6035c24fc4510a3",
+      "license_files": [
+        "LICENSE"
+      ],
+      "required_files": [
+        "references/zh-daily.md"
+      ]
     },
     {
       "id": "agent-reach",
@@ -118,7 +127,7 @@
       "scope": "team",
       "path": "skills/agent-reach",
       "core": false,
-      "requirements": "优先当前可用的连接器；外部CLI与账号按需核验",
+      "requirements": "能上网查就行；平台专用工具和账号按需要再配",
       "source": {
         "kind": "bundled-skill",
         "reference": "agent-reach",
@@ -126,15 +135,15 @@
         "repository": "https://github.com/Panniantong/Agent-Reach",
         "upstream_revision": "14c213405669414492bda0f8d52cc6531d062c45",
         "upstream_path": "agent_reach/skill",
-        "check_result": "updated-selectively",
+        "check_result": "adapted",
         "version": "1.6.0"
       },
       "adaptations": [
-        "合入当前统一 CLI 与上游能力边界；保留连接器、ego Lite 优先和只读约束",
-        "专用后端旧参考按需使用，不自动迁移登录或升级软件"
+        "入口改成中文，先用手头有的搜索和网页工具，写明官方消息去哪找、每条交出什么",
+        "合入上游 1.6.0 的统一 CLI 与能力边界；专用后端参考按需使用，不自动迁移登录或升级软件"
       ],
       "file_count": 12,
-      "sha256": "fc652c4d7cca0477d1196e3cb6c63a5703905c8c43b0ef30087b9ffe59449b61",
+      "sha256": "211091099289727c880ff7c4a8371bfce9e413c4e717e489cba6bc43133fad84",
       "license_files": [
         "LICENSE"
       ]
@@ -200,16 +209,16 @@
       "scope": "team",
       "path": "skills/ledger-sync-sop",
       "core": false,
-      "requirements": "业务系统与共享台账的本人登录权限；ego Lite 等可复用登录态的浏览器；写入方式按各环境自身工具链",
+      "requirements": "能看到数据的那一头，能编辑要写的表格；工具按手头的来",
       "source": {
         "kind": "team-contribution",
         "reference": "2026-11-10 团队成员分享的 WorkBuddy 台账同步技能 v1.1.1",
-        "last_checked": "2026-11-10",
-        "check_result": "reviewed-adapted"
+        "last_checked": "2026-12-23",
+        "check_result": "rewritten-in-project"
       },
       "adaptations": [
-        "入口 frontmatter 名称统一为本包技能 id，正文内容保持 v1.1.1 原样",
-        "六步流程与新手收料话术按各环境现有工具执行，不含具体系统、表格或账号"
+        "由固定六步重写为通用思路：先弄清四件事，怎么认出同一条，先列清单老师点头再写，写完读回",
+        "上手引导和拿不准时的判断各成一篇，例子不含具体系统、表格或账号"
       ],
       "required_files": [
         "references/judgment-rules.md",
@@ -217,7 +226,7 @@
       ],
       "license_files": [],
       "file_count": 5,
-      "sha256": "ce226fdf557caa51b60d357c77891ccffc9bcdc25a977e3c12e9c074ca973aec",
+      "sha256": "1b0bb093125183f2569fe96d861c0784cbf379c0e674e18b752d32fde11fa068",
       "external_tools": [
         "ego-browser"
       ]

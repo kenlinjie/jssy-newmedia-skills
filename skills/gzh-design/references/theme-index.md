@@ -8,14 +8,14 @@
 
 | 主题 | 主色 | 适用场景 | 组件库文件 | 正文下划线 CSS |
 |------|------|---------|-----------|---------------|
-| 摸鱼绿 | `#059669` emerald | 教程、测评、清单、工具盘点（卡片丰富、信息密度高，默认推荐） | `references/theme-moyu-green.md` | `border-bottom:2px solid #A7F3D0;font-weight:600;` |
-| 红白色系 | `#DC2626` 正红 | 深度分析、观点、力量感话题（经典编辑风，编号章节+引言卡+签名区，红色克制点睛） | `references/theme-red-white.md` | `border-bottom:2px solid #FECACA;font-weight:600;` |
-| 石墨极简风 | `#52525B` 石墨灰 | 设计、科技评论、专业观点、高端品牌（极简克制、留白理性、全灰阶） | `references/theme-graphite-minimal.md` | `border-bottom:2px solid #52525B;font-weight:600;` |
-| 留白禅意风 | `#4A5D52` 墨绿 | 禅意冥想、极简生活、深度随笔、艺术留白（呼吸感最强） | `references/theme-zen-whitespace.md` | `border-bottom:1.5px solid #B5C8BC;font-weight:500;` |
-| 摸鱼票据风 | `#059669` emerald | 测评、工具对比、创意评测（票据/门票视觉隐喻，星级评分+编号+硬阴影卡片） | `references/theme-moyu-ticket.md` | `border-bottom:2px solid #A7F3D0;font-weight:600;` |
-| 橄榄手记 | `#1e1f23` 墨黑（配橙 `#ed7b2f`） | 内刊手记、深度评测、案例复盘、系统性说明文档（编辑部内刊质感，分节形式多样，信息密度偏高） | `references/theme-olive-journal.md` | `border-bottom:2px solid #ed7b2f;font-weight:600;` |
-| 曜金专业风 | `#B99655` 香槟金（配石墨黑 `#171717`） | 深度观点、研究解读、品牌内容（近白留白、金线索引、连续阅读） | `references/theme-obsidian-gold-pro.md` | `border-bottom:1.5px solid #D5B77D;font-weight:700;` |
-| 黑金刊 | `#B78A3B` 暗金（配墨黑 `#171717`） | 杂志、思想随笔、科技评论（刊头式层级、金线分隔、编辑部留白） | `references/theme-black-gold-editorial.md` | `border-bottom:1.5px solid #D8C8A7;font-weight:600;` |
+| 摸鱼绿 | `#059669` emerald | 招生政策梳理、备考方法、资料清单、教程、测评（卡片丰富、信息密度高，默认推荐） | `references/theme-moyu-green.md` | `border-bottom:2px solid #A7F3D0;font-weight:600;` |
+| 红白色系 | `#DC2626` 正红 | 政策解读、重要提醒、深度分析、观点（经典编辑风，编号章节+引言卡+签名区，红色克制点睛） | `references/theme-red-white.md` | `border-bottom:2px solid #FECACA;font-weight:600;` |
+| 石墨极简风 | `#52525B` 石墨灰 | 学校介绍、专业观点、设计、科技评论（极简克制、留白理性、全灰阶） | `references/theme-graphite-minimal.md` | `border-bottom:2px solid #52525B;font-weight:600;` |
+| 留白禅意风 | `#4A5D52` 墨绿 | 教育随笔、给家长的信、深度随笔（呼吸感最强） | `references/theme-zen-whitespace.md` | `border-bottom:1.5px solid #B5C8BC;font-weight:500;` |
+| 摸鱼票据风 | `#059669` emerald | 活动报名、讲座预告、学校对比、测评（票据/门票视觉隐喻，星级评分+编号+硬阴影卡片） | `references/theme-moyu-ticket.md` | `border-bottom:2px solid #A7F3D0;font-weight:600;` |
+| 橄榄手记 | `#1e1f23` 墨黑（配橙 `#ed7b2f`） | 学员故事、课程介绍、案例复盘、内刊手记（编辑部内刊质感，分节形式多样，信息密度偏高） | `references/theme-olive-journal.md` | `border-bottom:2px solid #ed7b2f;font-weight:600;` |
+| 曜金专业风 | `#B99655` 香槟金（配石墨黑 `#171717`） | 名师专访、成绩与数据解读、品牌内容（近白留白、金线索引、连续阅读） | `references/theme-obsidian-gold-pro.md` | `border-bottom:1.5px solid #D5B77D;font-weight:700;` |
+| 黑金刊 | `#B78A3B` 暗金（配墨黑 `#171717`） | 人物故事、校区故事、思想随笔（刊头式层级、金线分隔、编辑部留白） | `references/theme-black-gold-editorial.md` | `border-bottom:1.5px solid #D8C8A7;font-weight:600;` |
 
 ## 选择建议
 

@@ -1,7 +1,9 @@
 # Agent Reach — companion reference
 
 The canonical entry for this shared package is [SKILL.md](SKILL.md).
-Use existing suitable connectors first; use Reach only to supply missing content.
+Use the search, page reading and browser you already have first; use Reach only to
+supply missing content. Each result item gives the key point, who published it,
+the publication date and the original link.
 
 ## Current command contract
 
