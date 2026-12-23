@@ -1,6 +1,6 @@
 {
   "name": "省域新媒体技能包",
-  "version": "2026.12.18",
+  "version": "2026.12.23",
   "python_minimum": "3.9",
   "skills": [
     {
@@ -26,7 +26,7 @@
       ],
       "license_files": [],
       "file_count": 3,
-      "sha256": "0aa5c7ecdc1780c205893f27d1d905e86ed60b6f5d9f1e7f53d87c7eca36a374",
+      "sha256": "38b75c0f2f21e0012f4845b9723bde5d6f3365efdb0dff614da1fea73f9d0794",
       "external_tools": [
         "dingtalk-cli",
         "ego-browser"
@@ -51,10 +51,11 @@
       },
       "adaptations": [
         "保留本机完整主题库与写作排版流程；补回已核实上游AGPL许可",
-        "合入上游曜金专业风、黑金刊主题及预览；保留写作、头图、主题选择与单HTML交付流程"
+        "合入上游曜金专业风、黑金刊主题及预览；保留写作、头图、主题选择与单HTML交付流程",
+        "写稿放宽到各学段和题材；头图尺寸、结尾引导和版式细节改为默认值；补充单篇仿样和跑不了 Python 时的做法"
       ],
       "file_count": 25,
-      "sha256": "75bcc9fb1517b739dec1870cf257dc0be19ebe684c2647eeb1e63937378be44d",
+      "sha256": "1b60fc7ece751d931cf9fd52fdf55bc4acb5cbfb208239f580d4b633c8cfbb42",
       "license_files": [
         "LICENSE"
       ]
@@ -140,12 +141,12 @@
     },
     {
       "id": "defuddle",
-      "title": "网页正文转Markdown",
+      "title": "保存网页正文",
       "category": "03 抖音与调研",
       "scope": "team",
       "path": "skills/defuddle",
       "core": false,
-      "requirements": "Defuddle CLI；需要时再安装，不代表已有登录态",
+      "requirements": "能读网页即可；装了 Defuddle CLI 取得更干净",
       "source": {
         "kind": "bundled-skill",
         "reference": "defuddle",
@@ -153,43 +154,43 @@
         "repository": "https://github.com/kepano/obsidian-skills",
         "upstream_revision": "3ccff5338ea700537839b21900aa5358a0402c98",
         "upstream_path": "skills/defuddle",
-        "check_result": "updated"
+        "check_result": "adapted"
       },
-      "adaptations": [],
+      "adaptations": [
+        "入口改为中文，先写要交出什么，再按手头条件选取法；保留 Defuddle 命令"
+      ],
       "file_count": 2,
-      "sha256": "5dceb811a708d55f78083be97c02b27288db7c98bcb8b9fc9c95fa23b60d154a",
+      "sha256": "22d5ee3aab7a74df19c20df030c51abfa87aec322e36e89ea1f424e3d7afbe3a",
       "license_files": [
         "LICENSE"
       ]
     },
     {
       "id": "douyin-live-competitor-monitor",
-      "title": "检查同行直播监测",
+      "title": "同行直播监测",
       "category": "03 抖音与调研",
       "scope": "team",
       "path": "skills/douyin-live-competitor-monitor",
       "core": false,
-      "requirements": "一台常开的 Windows 工作机与已部署的监控程序目录；Python 3.11+；发信与站点部署按各环境实际平台",
+      "requirements": "要盯的账号；做法按使用者电脑的条件选，最轻的一种不用装任何东西",
       "source": {
         "kind": "team-contribution",
         "reference": "2026-11-10 团队成员分享的竞品直播间 24h 监控技能（运维手册版）",
-        "last_checked": "2026-11-10",
-        "check_result": "reviewed-adapted"
+        "last_checked": "2026-12-23",
+        "check_result": "rewritten-in-project"
       },
       "adaptations": [
-        "本机路径、站点地址、分享码与收件人移入 local-config.md，正文改用占位符",
-        "竞品账号名与地市信息改为通用描述",
-        "healthcheck.py 的默认程序目录改为必填参数或环境变量，避免落到他人机器路径"
+        "由一套监控程序的运维手册重写为通用思路，不绑定系统、程序目录或自动化平台",
+        "复盘与多场对比保留方法，例子换成中性示例"
       ],
       "required_files": [
-        "local-config.example.md",
-        "references/runbook.md",
-        "references/architecture.md",
-        "scripts/healthcheck.py"
+        "references/review.md",
+        "references/compare.md",
+        "references/auto.md"
       ],
       "license_files": [],
-      "file_count": 10,
-      "sha256": "649a2da1c7fca37ff296822472c19efe256e1bd7cf59b764a80453828fbe5151",
+      "file_count": 4,
+      "sha256": "6ff742f6d261e93dcd9dd9f2df017b9d66ec0c7e97761620225ead520b260ced",
       "external_tools": []
     },
     {

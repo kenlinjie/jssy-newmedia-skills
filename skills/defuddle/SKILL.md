@@ -1,41 +1,35 @@
 ---
 name: defuddle
-description: Extract clean Markdown from HTML pages with Defuddle CLI.
+description: 把网页正文取下来存成文档，去掉广告、菜单和推荐位。老师给了链接，说“把这篇存下来”“把这个网页整理成文档”时用。还没有链接、只是要找资料时不用。
 ---
 
-# Defuddle
+# 存网页正文
 
-Use Defuddle CLI to extract clean readable content from web pages. Prefer over WebFetch for standard web pages — it removes navigation, ads, and clutter, reducing token usage.
+老师给一个或几个链接，把正文取下来，存成老师打得开的文档。
 
-If not installed: `npm install -g defuddle`
+## 交出什么
 
-## Usage
+留下标题、发布单位或作者、发布日期、原文链接、正文、图片和表格。菜单、广告、推荐阅读和页脚去掉。
 
-Always use `--md` for markdown output:
+格式跟着用途走：要编辑或打印就存 Word，要留着给 AI 接着用就存 Markdown，文件夹里已有同类文件就跟它一致。文件名用“日期 标题”。
+
+## 怎么取
+
+从手头现成的开始，取到完整正文就停。
+
+1. 你自己能读网页，直接读，再按上面的要求整理。
+2. 电脑上有 Defuddle，就用它，取出来最干净，命令在下面。
+3. 要登录才能看，或打开是空白的，用老师已经登录的浏览器打开再取。
+4. 都取不到，请老师把正文复制过来，或截图给你。
+
+取完看开头和结尾是不是都在。有“展开全文”或分页的，要取全。
+
+## Defuddle 命令
 
 ```bash
-defuddle parse <url> --md
+defuddle parse <url> --md                 # 正文转成 Markdown
+defuddle parse <url> --md -o content.md   # 存成文件
+defuddle parse <url> -p title             # 只取标题，也可换成 description、domain
 ```
 
-Save to file:
-
-```bash
-defuddle parse <url> --md -o content.md
-```
-
-Extract specific metadata:
-
-```bash
-defuddle parse <url> -p title
-defuddle parse <url> -p description
-defuddle parse <url> -p domain
-```
-
-## Output formats
-
-| Flag | Format |
-|------|--------|
-| `--md` | Markdown (default choice) |
-| `--json` | JSON with both HTML and markdown |
-| (none) | HTML |
-| `-p <name>` | Specific metadata property |
+没装时，前面的办法够用就不装。批量存网页想装它，需要 Node.js，老师同意后运行 `npm install -g defuddle`。

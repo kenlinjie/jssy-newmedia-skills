@@ -12,6 +12,8 @@ description: 省域新媒体工作的技能入口。用于跨公众号、文案�
 - 升学公众号写稿与排版：`gzh-design`，已有原稿直接处理，检索写作保留事实核验与来源披露。
 - 文案润色：`write`。
 - 差旅报销：`egolite-travel-reimbursement`，引导老师本人登录 ego Lite，先学本人审批通过的旧单（含审批记录和附件），出填法卡确认一次再填，也处理被驳回的单；个人填法存在项目外，默认存草稿不提交。
+- 同行直播：`douyin-live-competitor-monitor`，给的是盯播和复盘的思路，工具和跑法按老师的电脑来定。
+- 台账：`ledger-sync-sop`，先列出要改的清单，老师确认后再写表。
 - 查找与保存资料：查出处用 `agent-reach`，已有链接就用 `defuddle` 把网页正文存下来。
 - 钉钉协作：直接使用[钉钉 CLI 官方站](https://open.dingtalk.com/dingtalk-cli)提供的安装、授权和官方技能；命令细节按[官方命令参考](https://open.dingtalk.com/dingtalk-dev/wiki)及当前 CLI 核验。本项目不附带钉钉产品技能，业务操作统一用 `dws`。
 

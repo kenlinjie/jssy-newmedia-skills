@@ -24,7 +24,7 @@
 | --- | --- |
 | 省域新媒体综合工作入口 | [province-new-media](skills/province-new-media/SKILL.md) |
 | 公众号写稿与排版 | [gzh-design](skills/gzh-design/SKILL.md) |
-| 检查同行直播监测 | [douyin-live-competitor-monitor](skills/douyin-live-competitor-monitor/SKILL.md) |
+| 同行直播监测 | [douyin-live-competitor-monitor](skills/douyin-live-competitor-monitor/SKILL.md) |
 | 业务台账同步 | [ledger-sync-sop](skills/ledger-sync-sop/SKILL.md) |
 | ego Lite 差旅报销 | [egolite-travel-reimbursement](skills/egolite-travel-reimbursement/SKILL.md) |
 | 文案修改与去AI腔 | [write](skills/write/SKILL.md) |

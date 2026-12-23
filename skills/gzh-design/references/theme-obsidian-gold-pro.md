@@ -114,7 +114,7 @@
 </section>
 <section style="margin:24px 10px 34px;padding:16px;text-align:center;border-top:1px solid #E6D8BD;">
   <p style="margin:0;color:#8C6C35;font-size:11px;letter-spacing:1.8px;"><span leaf="">AUTHOR NOTE</span></p>
-  <p style="margin:8px 0 0;color:#252525;font-size:14px;line-height:1.8;"><span leaf="">我是 AI交付局。</span></p>
+  <p style="margin:8px 0 0;color:#252525;font-size:14px;line-height:1.8;"><span leaf="">我是 {{作者名}}，{{简介}}。</span></p>
   <p style="margin:6px 0 0;color:#625D55;font-size:13px;line-height:1.8;"><span leaf="">如果这篇内容带来启发，欢迎点赞、在看、转发。</span></p>
 </section>
 ```
